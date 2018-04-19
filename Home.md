@@ -6,5 +6,5 @@ Welcome to the human-navigation-unity wiki!
 
 ### Details of the Unity project
 
-- [ROS Message](https://github.com/PartnerRobotChallengeVirtual/handyman-ros/wiki/RosMessage) (Jump to another wiki page)
+- [ROS Message](https://github.com/PartnerRobotChallengeVirtual/human-navigation-ros/wiki/RosMessage) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
