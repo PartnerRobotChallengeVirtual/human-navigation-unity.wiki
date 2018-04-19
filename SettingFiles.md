@@ -19,14 +19,7 @@ https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 3 </td><td> isGraspableObjects<br>PositionRandom </td><td> bool </td><td> false </td>
-  <td> <strong>true:</strong> The positions of graspable objects are decided randomly when executed. <br>
-  And outputs EnvironmentInfoXX.json. <br>
-  <strong>false:</strong> The positions of graspable objects are decided using EnvironmentInfoXX.json. <br>
-  And doesn't output EnvironmentInfoXX.json. </td>
-</tr>
-<tr>
-  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> 3 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
