@@ -13,7 +13,7 @@ https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 </tr>
 <tr>
   <td> 2 </td><td> recoverUsingScoreFile </td><td> bool </td><td> false </td>
-  <td> Read HandymanScore.txt or not. <br>
+  <td> Read HumanNaviScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
   <strong>true:</strong> Start from the continuation of the score file. <br>
   <strong>false:</strong> Normal mode. </td>
@@ -23,6 +23,10 @@ https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
   <td> Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
+</tr>
+<tr>
+  <td> 4 </td><td> taskInfoList </td><td> TaskInfo[] </td><td>  </td>
+  <td>The environment, target object, and the destination to place the target object.</td>
 </tr>
 </table>
 
