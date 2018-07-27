@@ -11,7 +11,7 @@ The Human Navigation program and robot controller communicate through the basic 
 # Flow
 
 The flow of the competitive challenge is outlined below.
-1. Team member launches the ROSBridge server, SIGVerse ROSBridge server and robot controller.
+1. Team member launches the ROSBridge server, SIGVerse ROSBridge server, and robot controller.
 1. The operator (Competition committee) launches human_navi.exe
 1. The test subject puts on the Oculus Rift & Touch.
 1. The operator presses the trial start button.
@@ -26,8 +26,8 @@ The flow of the competitive challenge is outlined below.
    - If the target object is placed on the destination, points are awarded.
 1. Each trial is finished by events below.
    - The target object is placed on the destination: The Moderator sends the “Task_ succeeded” message to the robot controller.
-   - "Give_up" is sent from the robot controller: The robot can send "Give_up" message if it is impossible to achieve the task. In that case, the trial is aborted and the Moderator sends the “Task_faild” message to the robot controller.
-   - Time is up: The Moderator sends the “Task_faild” message to the robot controller.
+   - "Give_up" is sent from the robot controller: The robot can send "Give_up" message if it is impossible to achieve the task. In that case, the trial is aborted and the Moderator sends the “Task_failed” message to the robot controller.
+   - Time is up: The Moderator sends the “Task_failed” message to the robot controller.
 1. Trial ends.
    - If no trials are left, the moderator sends “Mission_complete” message to the robot controller.
    - If any trials are left:
