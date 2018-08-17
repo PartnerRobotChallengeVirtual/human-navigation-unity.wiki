@@ -2,9 +2,10 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / HumanNavi / HumanNaviConfig.json
 1. SIGVerseConfig / HumanNavi / HumanNaviScore.json
 
-For configuration files of SIGVerse please refer to following website.  
+For configuration files of SIGVerse please refer to the following website.  
 https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 
+# HumanNaviConfig.json
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
