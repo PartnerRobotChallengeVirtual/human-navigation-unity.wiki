@@ -26,8 +26,9 @@ https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 <tr>
   <td> 4 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
+  <strong>0:</strong> Do nothing <br>
   <strong>1:</strong> Record motions of scene objects. <br>
-  <strong>2:</strong> Play the recorded motions. It is debug mode. </td>
+  <strong>2:</strong> Play the recorded motions. </td>
 </tr>
 <tr>
   <td> 5 </td><td> taskInfoList </td><td> TaskInfo[] </td><td>  </td>
