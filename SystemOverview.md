@@ -21,12 +21,12 @@ The flow of the competitive challenge is outlined below.
 1. The moderator sends the *TaskInfo* to the robot. The *TaskInfo* includes the target object and destination.
 1. The robot controller generates and sends the *guidance_message* vocal statement to the robot. The robot controller can send *guidance_message* in an arbitrary timing.
 1. The test subject follows the vocal statement to take the target object and to place it on the designated location (destination). The test subject can request a guidance message. After the test subject requested a new guidance message, the “Guidance_request” message is sent to the robot controller.
-   - If the target object is grasped, points are awarded.
-   - If the wrong object is grasped before the target object is grasped, a time penalty is given.
-   - If the target object is placed on the destination, points are awarded.
-   - If the number of instruction exceeds 15 times, a time penalty is given.
+   - If the target object is grasped, points will be awarded.
+   - If the wrong object is grasped before the target object is grasped, a penalty will be given.
+   - If the target object is placed in/on the destination, points will be awarded.
+   - If the number of instruction exceeds 15 times, a penalty will be given.
 1. Each session is finished by events below.
-   - The target object is placed on the destination: The Moderator sends the “Task_succeeded” message to the robot controller.
+   - The target object is placed in/on the destination: The Moderator sends the “Task_succeeded” message to the robot controller.
    - "Give_up" is sent from the robot controller: The robot can send "Give_up" message if it is impossible to achieve the task. In that case, the session is aborted and the Moderator sends the “Task_failed” message to the robot controller.
    - Time is up: The Moderator sends the “Task_failed” message to the robot controller.
 1. Session ends.
