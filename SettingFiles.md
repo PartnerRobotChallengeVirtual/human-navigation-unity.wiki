@@ -9,29 +9,33 @@ https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
-  <td> 1 </td><td> sessionTimeLimit</td><td> int </td><td> 300 </td>
+  <td> 1 </td><td> teamName </td><td> string </td><td> Hum@n Navigation </td>
+  <td> Team Name </td>
+</tr>
+<tr>
+  <td> 2 </td><td> sessionTimeLimit</td><td> int </td><td> 300 </td>
   <td> Time limit of each session [second] </td>
 </tr>
 <tr>
-  <td> 2 </td><td> maxNumberOfTrials </td><td> int </td><td> 12 </td>
+  <td> 3 </td><td> maxNumberOfTrials </td><td> int </td><td> 12 </td>
   <td> Max number of the trials </td>
 </tr>
 <tr>
-  <td> 3 </td><td> recoverUsingScoreFile </td><td> bool </td><td> false </td>
+  <td> 4 </td><td> recoverUsingScoreFile </td><td> bool </td><td> false </td>
   <td> Read HumanNaviScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
   <strong>true:</strong> Start from the continuation of the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 4 </td><td> playbackType </td><td> int </td><td> 1 </td>
+  <td> 5 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
   <strong>0:</strong> Do nothing <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. </td>
 </tr>
 <tr>
-  <td> 5 </td><td> taskInfoList </td><td> TaskInfo[] </td><td>  </td>
+  <td> 6 </td><td> taskInfoList </td><td> TaskInfo[] </td><td>  </td>
   <td>The environment, target object, and the destination to place the target object.</td>
 </tr>
 </table>
